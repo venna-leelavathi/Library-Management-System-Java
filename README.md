@@ -68,3 +68,14 @@ On Linux/Mac use `:` instead of `;` in the classpath.
 - This README
 - `PROJECT_REPORT.md`
 - Screenshots: run the app and save console photos in a `screenshots` folder
+OUTPUT SCREENSHOTS:-
+<img width="1920" height="1080" alt="Screenshot (762)" src="https://github.com/user-attachments/assets/c994d3ca-47cd-46d4-a029-96f6dd11c637" />
+<img width="1920" height="1080" alt="Screenshot (763)" src="https://github.com/user-attachments/assets/d08ac069-bba9-4236-bcef-3072d3833706" />
+<img width="1920" height="1080" alt="Screenshot (764)" src="https://github.com/user-attachments/assets/8136edef-1bf4-4ea5-8b2b-1b888d4f1922" />
+<img width="1920" height="1080" alt="Screenshot (765)" src="https://github.com/user-attachments/assets/d3d9db29-ddf0-4d8b-9902-9ad70cee3b92" />
+<img width="1920" height="1080" alt="Screenshot (766)" src="https://github.com/user-attachments/assets/7c2c0d68-f32d-4414-a968-0fb113de0bd4" />
+
+
+
+
+
